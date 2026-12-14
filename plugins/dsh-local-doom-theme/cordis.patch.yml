@@ -1,0 +1,4 @@
+# Local Doctor Doom dark theme with proactive ledge-walking companion.
+- insert:
+    - id: doom-theme
+      name: 'dsh-local-doom-theme'

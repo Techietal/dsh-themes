@@ -1,0 +1,23 @@
+{
+  "name": "dsh-local-theme-switcher",
+  "version": "0.1.0",
+  "private": true,
+  "description": "In-app Settings theme switcher for local dsh Web GUI themes (Doctor Doom, Cherry Blossom, Sakura Meadow, Winter Night, Claude Warm, and Default).",
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./client": "./lib/client.js",
+    "./package.json": "./package.json"
+  },
+  "files": ["lib", "cordis.patch.yml", "scripts"],
+  "dsh": {
+    "client": {
+      "platform": "web",
+      "inject": ["@deepseek-ai/dsh-client-ui-theme"]
+    },
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "name": "dsh-local-doom-theme",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Latverian dark theme for the dsh Web GUI featuring a proactive mini Doctor Doom who patrols box ledges, leaps between cards, flies through open gutters, and lands trailer-style window dives without ever obstructing text.",
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./client": "./lib/client.js",
+    "./package.json": "./package.json"
+  },
+  "files": ["lib", "cordis.patch.yml", "README.md"],
+  "dsh": {
+    "client": {
+      "platform": "web",
+      "inject": ["@deepseek-ai/dsh-client-ui-theme"]
+    },
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

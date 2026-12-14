@@ -1,0 +1,13 @@
+{
+  "name": "dsh-themes",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Custom Web GUI themes and in-app Settings theme switcher for DeepSeek Harness (dsh).",
+  "type": "module",
+  "scripts": {
+    "build": "python3 plugins/dsh-local-theme-switcher/scripts/build.py",
+    "install-dsh": "node scripts/install.mjs",
+    "install-dsh:link": "node scripts/install.mjs --link",
+    "uninstall-dsh": "node scripts/uninstall.mjs"
+  }
+}

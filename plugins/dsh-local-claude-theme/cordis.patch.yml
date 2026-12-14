@@ -1,0 +1,5 @@
+# Local warm (Claude-inspired) theme. The bundle's own row is the plugin,
+# inserted here so the profile's dsh.profile.bundles selection mounts it.
+- insert:
+    - id: claude-theme
+      name: 'dsh-local-claude-theme'

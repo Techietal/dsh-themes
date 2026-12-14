@@ -1,0 +1,4 @@
+# Sakura drift theme: pink petals fall from edge trees, behind the chat.
+- insert:
+    - id: sakura-theme
+      name: 'dsh-local-sakura-theme'

@@ -1,0 +1,4 @@
+# Local in-app Settings theme switcher for all installed local themes.
+- insert:
+    - id: theme-switcher
+      name: 'dsh-local-theme-switcher'

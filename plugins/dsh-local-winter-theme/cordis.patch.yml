@@ -1,0 +1,4 @@
+# Local midnight winter theme with continuous snowfall.
+- insert:
+    - id: winter-theme
+      name: 'dsh-local-winter-theme'

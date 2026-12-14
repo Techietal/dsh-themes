@@ -1,0 +1,4 @@
+# Local animated pink-leaves blossom theme.
+- insert:
+    - id: blossom-theme
+      name: 'dsh-local-blossom-theme'
